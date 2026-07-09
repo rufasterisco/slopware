@@ -1,0 +1,22 @@
+# Raw PR patches — large, re-downloadable from GitHub (see METHODOLOGY.md Step 2).
+# The extracted data (repos.json) is the durable artifact.
+patches/
+
+# Per-repo API response cache — rebuilt by fetch_repo_status.py, resumable.
+repo_cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Machine-local Claude Code settings (not shared)
+.claude/settings.local.json
+
+# nusa session logs / memory + its LFS config — not committed yet
+.nusa/
+.gitattributes
+.lfsconfig
+
+# Local scratch
+*.tmp
+/tmp/

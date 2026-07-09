@@ -1,0 +1,52 @@
+{
+  "anchor_date": "2026-07-08",
+  "stale_threshold_months": 3,
+  "note": "Rates use the reliable, GitHub-only repo set. abandoned = deleted OR no non-trivial commit in >=3 months (heuristic).",
+  "cohorts": {
+    "ai_slop": {
+      "unique_repos": 117,
+      "github": 116,
+      "non_github": 1,
+      "exists": 103,
+      "deleted": 13,
+      "deleted_pct": 11.2,
+      "archived": 2,
+      "age_buckets": {
+        "<1mo": 38,
+        "1-3mo": 20,
+        "3-6mo": 36,
+        ">6mo": 9
+      },
+      "age_n": 103,
+      "stale_ge_3mo": 45,
+      "stale_pct_of_surviving": 43.7,
+      "heuristic_abandoned": 58,
+      "heuristic_alive": 58,
+      "heuristic_abandoned_pct": 50.0,
+      "heuristic_alive_pct": 50.0
+    },
+    "baseline": {
+      "unique_repos": 367,
+      "github": 332,
+      "non_github": 35,
+      "exists": 316,
+      "deleted": 16,
+      "deleted_pct": 4.8,
+      "archived": 4,
+      "age_buckets": {
+        "<1mo": 129,
+        "1-3mo": 63,
+        "3-6mo": 91,
+        ">6mo": 33
+      },
+      "age_n": 316,
+      "stale_ge_3mo": 124,
+      "stale_pct_of_surviving": 39.2,
+      "heuristic_abandoned": 140,
+      "heuristic_alive": 192,
+      "heuristic_abandoned_pct": 42.2,
+      "heuristic_alive_pct": 57.8
+    }
+  },
+  "repos_in_both_cohorts": 40
+}

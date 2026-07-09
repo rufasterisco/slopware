@@ -1,0 +1,1250 @@
+[
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-04-01T23:02:09Z",
+    "number": 8266,
+    "state": "closed",
+    "title": "Add io.github.karlmh.srcbox",
+    "url": "https://github.com/flathub/flathub/pull/8266"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-29T19:28:44Z",
+    "number": 8246,
+    "state": "closed",
+    "title": "Add com.monochrome.music",
+    "url": "https://github.com/flathub/flathub/pull/8246"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-29T18:48:33Z",
+    "number": 8244,
+    "state": "closed",
+    "title": "Add io.github.AhmadTakkoush.QuranRadio",
+    "url": "https://github.com/flathub/flathub/pull/8244"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-28T09:05:51Z",
+    "number": 8233,
+    "state": "closed",
+    "title": "Add com.github.Marc1326.AnvilOrganizer",
+    "url": "https://github.com/flathub/flathub/pull/8233"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-28T07:56:36Z",
+    "number": 8232,
+    "state": "closed",
+    "title": "Add io.github.marky_editor.marky",
+    "url": "https://github.com/flathub/flathub/pull/8232"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-27T22:50:42Z",
+    "number": 8230,
+    "state": "closed",
+    "title": "Add com.github._0_don.clippy",
+    "url": "https://github.com/flathub/flathub/pull/8230"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-27T22:28:30Z",
+    "number": 8229,
+    "state": "closed",
+    "title": "Add com.github._0_don.clippy",
+    "url": "https://github.com/flathub/flathub/pull/8229"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-27T10:46:38Z",
+    "number": 8226,
+    "state": "closed",
+    "title": "Add com.github.ks1686.genv",
+    "url": "https://github.com/flathub/flathub/pull/8226"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-26T14:45:22Z",
+    "number": 8217,
+    "state": "closed",
+    "title": "Add org.legcord.Legcord",
+    "url": "https://github.com/flathub/flathub/pull/8217"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-26T14:40:01Z",
+    "number": 8216,
+    "state": "closed",
+    "title": "Add org.legcord.Legcord",
+    "url": "https://github.com/flathub/flathub/pull/8216"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-25T17:13:33Z",
+    "number": 8207,
+    "state": "closed",
+    "title": "Add com.convocados.app",
+    "url": "https://github.com/flathub/flathub/pull/8207"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-25T15:16:16Z",
+    "number": 8205,
+    "state": "closed",
+    "title": "Add com.github.achrafsoltani.Merisio",
+    "url": "https://github.com/flathub/flathub/pull/8205"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-25T14:09:33Z",
+    "number": 8204,
+    "state": "closed",
+    "title": "Add io.github.TutoElectroWeb.SerialSSHTerm",
+    "url": "https://github.com/flathub/flathub/pull/8204"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-25T03:40:16Z",
+    "number": 8201,
+    "state": "closed",
+    "title": "Add Midori Browser (org.astian.midori)",
+    "url": "https://github.com/flathub/flathub/pull/8201"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-24T23:21:42Z",
+    "number": 8198,
+    "state": "closed",
+    "title": "Add OpenMetaverseKit",
+    "url": "https://github.com/flathub/flathub/pull/8198"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-24T23:21:39Z",
+    "number": 8197,
+    "state": "closed",
+    "title": "Add UBI System",
+    "url": "https://github.com/flathub/flathub/pull/8197"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-24T16:30:59Z",
+    "number": 8193,
+    "state": "closed",
+    "title": "Add fr.nationsglory.launcher",
+    "url": "https://github.com/flathub/flathub/pull/8193"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-24T03:29:44Z",
+    "number": 8187,
+    "state": "closed",
+    "title": "Add org.cryptographic_triangles.TrianglesQt",
+    "url": "https://github.com/flathub/flathub/pull/8187"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-24T02:57:41Z",
+    "number": 8186,
+    "state": "closed",
+    "title": "Add org.ferrum_lang.ferrumc",
+    "url": "https://github.com/flathub/flathub/pull/8186"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-23T13:51:14Z",
+    "number": 8179,
+    "state": "closed",
+    "title": "add com.orcaslicer.OrcaSlicer",
+    "url": "https://github.com/flathub/flathub/pull/8179"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-22T13:52:02Z",
+    "number": 8174,
+    "state": "closed",
+    "title": "Add io.github.HakanSeven12.H7CAD",
+    "url": "https://github.com/flathub/flathub/pull/8174"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-22T11:12:04Z",
+    "number": 8171,
+    "state": "closed",
+    "title": "Add `me.tyrrrz.DiscordChatExporter`",
+    "url": "https://github.com/flathub/flathub/pull/8171"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-21T16:42:50Z",
+    "number": 8164,
+    "state": "closed",
+    "title": "Add com.kernelerror.cm2016",
+    "url": "https://github.com/flathub/flathub/pull/8164"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-21T15:30:05Z",
+    "number": 8162,
+    "state": "closed",
+    "title": "Add org.fluxer.World",
+    "url": "https://github.com/flathub/flathub/pull/8162"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-20T23:05:57Z",
+    "number": 8158,
+    "state": "closed",
+    "title": "Add io.github.IdleEndeavor.Sift",
+    "url": "https://github.com/flathub/flathub/pull/8158"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-20T19:25:55Z",
+    "number": 8157,
+    "state": "closed",
+    "title": "Add chat.gratonite.Desktop",
+    "url": "https://github.com/flathub/flathub/pull/8157"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-20T16:11:39Z",
+    "number": 8153,
+    "state": "closed",
+    "title": "Add io.github.charly_vibes.fotos",
+    "url": "https://github.com/flathub/flathub/pull/8153"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-20T04:03:23Z",
+    "number": 8147,
+    "state": "closed",
+    "title": "Add com.github.codevardhan.caffeine-applet",
+    "url": "https://github.com/flathub/flathub/pull/8147"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-18T13:48:27Z",
+    "number": 8133,
+    "state": "closed",
+    "title": "Add io.github.gheop.dorso",
+    "url": "https://github.com/flathub/flathub/pull/8133"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-18T05:22:43Z",
+    "number": 8132,
+    "state": "closed",
+    "title": "Add me.shaweel.shaweelTimer",
+    "url": "https://github.com/flathub/flathub/pull/8132"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-17T01:05:49Z",
+    "number": 8114,
+    "state": "closed",
+    "title": "Add io.github.axeia.qBittorrentCompanion",
+    "url": "https://github.com/flathub/flathub/pull/8114"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-16T14:51:17Z",
+    "number": 8111,
+    "state": "closed",
+    "title": "Add io.github.erkanoz.LifeOsTV",
+    "url": "https://github.com/flathub/flathub/pull/8111"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-16T13:40:45Z",
+    "number": 8110,
+    "state": "closed",
+    "title": "Add io.github.erkanoz.LifeOsTV",
+    "url": "https://github.com/flathub/flathub/pull/8110"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-15T02:37:04Z",
+    "number": 8097,
+    "state": "closed",
+    "title": "Add io.github.scerelli.Documentius",
+    "url": "https://github.com/flathub/flathub/pull/8097"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-15T02:20:38Z",
+    "number": 8096,
+    "state": "closed",
+    "title": "Add Taskwire — Modern Linux System Monitor",
+    "url": "https://github.com/flathub/flathub/pull/8096"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-14T22:37:00Z",
+    "number": 8093,
+    "state": "closed",
+    "title": "Closed",
+    "url": "https://github.com/flathub/flathub/pull/8093"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-14T20:52:44Z",
+    "number": 8091,
+    "state": "closed",
+    "title": "Add org.sinzala.silori",
+    "url": "https://github.com/flathub/flathub/pull/8091"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-14T18:54:00Z",
+    "number": 8090,
+    "state": "closed",
+    "title": "Add org.sinzala.silori",
+    "url": "https://github.com/flathub/flathub/pull/8090"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-14T18:37:49Z",
+    "number": 8089,
+    "state": "closed",
+    "title": "Add com.freemidichords.MIDIChords",
+    "url": "https://github.com/flathub/flathub/pull/8089"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-14T15:25:28Z",
+    "number": 8088,
+    "state": "closed",
+    "title": "Add com.upcreate.webstree",
+    "url": "https://github.com/flathub/flathub/pull/8088"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-14T08:31:25Z",
+    "number": 8087,
+    "state": "closed",
+    "title": "Add io.github.rdoxalis.bluesoundplayer",
+    "url": "https://github.com/flathub/flathub/pull/8087"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-13T08:42:04Z",
+    "number": 8077,
+    "state": "closed",
+    "title": "Add com.fogpanther.FogPanther",
+    "url": "https://github.com/flathub/flathub/pull/8077"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-12T21:14:09Z",
+    "number": 8075,
+    "state": "closed",
+    "title": "Add io.github.cortega26.DNSpect",
+    "url": "https://github.com/flathub/flathub/pull/8075"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-12T21:01:26Z",
+    "number": 8074,
+    "state": "closed",
+    "title": "Add io.github.cortega26.DNSpect",
+    "url": "https://github.com/flathub/flathub/pull/8074"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-12T13:45:38Z",
+    "number": 8073,
+    "state": "closed",
+    "title": "Add com.talkye.scriber",
+    "url": "https://github.com/flathub/flathub/pull/8073"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-11T17:12:31Z",
+    "number": 8067,
+    "state": "closed",
+    "title": "com.aramczgames.helljump",
+    "url": "https://github.com/flathub/flathub/pull/8067"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-11T16:06:22Z",
+    "number": 8065,
+    "state": "closed",
+    "title": "Add ai.claude.Desktop",
+    "url": "https://github.com/flathub/flathub/pull/8065"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-11T12:49:25Z",
+    "number": 8063,
+    "state": "closed",
+    "title": "com.aramczgames.helljump",
+    "url": "https://github.com/flathub/flathub/pull/8063"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-11T00:17:02Z",
+    "number": 8057,
+    "state": "closed",
+    "title": "Add io.github.hyprismteam.HyPrism",
+    "url": "https://github.com/flathub/flathub/pull/8057"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-10T20:54:26Z",
+    "number": 8055,
+    "state": "closed",
+    "title": "com.aramczgames.helljump",
+    "url": "https://github.com/flathub/flathub/pull/8055"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-10T08:20:15Z",
+    "number": 8045,
+    "state": "closed",
+    "title": "Add com.pangoterm.PangoTerm",
+    "url": "https://github.com/flathub/flathub/pull/8045"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-08T14:35:21Z",
+    "number": 8032,
+    "state": "closed",
+    "title": "New app io.GitHub.steeb k.synchronicity",
+    "url": "https://github.com/flathub/flathub/pull/8032"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-08T10:08:59Z",
+    "number": 8029,
+    "state": "closed",
+    "title": "Add io.github.alihaydarsucu.GitHubPuller",
+    "url": "https://github.com/flathub/flathub/pull/8029"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-07T20:31:42Z",
+    "number": 8021,
+    "state": "closed",
+    "title": "Add GitHub Puller (io.github.alihaydarsucu.GitHubPuller)",
+    "url": "https://github.com/flathub/flathub/pull/8021"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-07T17:33:24Z",
+    "number": 8017,
+    "state": "closed",
+    "title": "Add org.nebulaprojects.files",
+    "url": "https://github.com/flathub/flathub/pull/8017"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-07T12:42:23Z",
+    "number": 8014,
+    "state": "closed",
+    "title": "Add io.github.rajnisht7.ClipVault",
+    "url": "https://github.com/flathub/flathub/pull/8014"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-06T03:32:23Z",
+    "number": 8009,
+    "state": "closed",
+    "title": "Add io.github.petar030.cosmic-pomodoro",
+    "url": "https://github.com/flathub/flathub/pull/8009"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-05T19:52:08Z",
+    "number": 8005,
+    "state": "closed",
+    "title": "Add com.loqu8.Copyworks",
+    "url": "https://github.com/flathub/flathub/pull/8005"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-05T00:26:34Z",
+    "number": 7997,
+    "state": "closed",
+    "title": "Add com.github.sniper1720.khushu",
+    "url": "https://github.com/flathub/flathub/pull/7997"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-04T20:18:22Z",
+    "number": 7996,
+    "state": "closed",
+    "title": "Add com.fxsound.linux",
+    "url": "https://github.com/flathub/flathub/pull/7996"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-04T18:49:51Z",
+    "number": 7995,
+    "state": "closed",
+    "title": "Add app.rayadams.number2text",
+    "url": "https://github.com/flathub/flathub/pull/7995"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-04T15:27:34Z",
+    "number": 7994,
+    "state": "closed",
+    "title": "Add io.github.mattianelo.Deployd",
+    "url": "https://github.com/flathub/flathub/pull/7994"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-04T03:56:20Z",
+    "number": 7989,
+    "state": "closed",
+    "title": "Add app.rayadams.number2text",
+    "url": "https://github.com/flathub/flathub/pull/7989"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-03T17:16:25Z",
+    "number": 7987,
+    "state": "closed",
+    "title": "Add com.cosmic.browser",
+    "url": "https://github.com/flathub/flathub/pull/7987"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-03T08:34:21Z",
+    "number": 7979,
+    "state": "closed",
+    "title": "Add io.github.kmwallio.UltimateSlice",
+    "url": "https://github.com/flathub/flathub/pull/7979"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-03T02:55:23Z",
+    "number": 7977,
+    "state": "closed",
+    "title": "Add io.github.jye16.OrbitTrack",
+    "url": "https://github.com/flathub/flathub/pull/7977"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-03T00:02:04Z",
+    "number": 7975,
+    "state": "closed",
+    "title": "Add io.github.simonschubert.Kai",
+    "url": "https://github.com/flathub/flathub/pull/7975"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-02T15:05:36Z",
+    "number": 7970,
+    "state": "closed",
+    "title": "New pr",
+    "url": "https://github.com/flathub/flathub/pull/7970"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-02T04:00:08Z",
+    "number": 7967,
+    "state": "closed",
+    "title": "Add com.galacticpirateradio.ethereal-waves",
+    "url": "https://github.com/flathub/flathub/pull/7967"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-03-01T20:36:03Z",
+    "number": 7964,
+    "state": "closed",
+    "title": "Add com.gryt.Chat",
+    "url": "https://github.com/flathub/flathub/pull/7964"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-28T04:23:17Z",
+    "number": 7953,
+    "state": "closed",
+    "title": "Add io.github.switch_bros.SteamLibraryManager",
+    "url": "https://github.com/flathub/flathub/pull/7953"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-27T22:13:28Z",
+    "number": 7951,
+    "state": "closed",
+    "title": "com.storcke64.hts time",
+    "url": "https://github.com/flathub/flathub/pull/7951"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-27T21:21:33Z",
+    "number": 7950,
+    "state": "closed",
+    "title": "Add org.steamlibrarymanager.SteamLibraryManager",
+    "url": "https://github.com/flathub/flathub/pull/7950"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-27T20:49:16Z",
+    "number": 7949,
+    "state": "closed",
+    "title": "Add io.github.c3c4d4.minivmac",
+    "url": "https://github.com/flathub/flathub/pull/7949"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-27T19:49:26Z",
+    "number": 7948,
+    "state": "closed",
+    "title": "Add io.github.erascardsilva.agenteIA (v2 - generative-ai compliance)",
+    "url": "https://github.com/flathub/flathub/pull/7948"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-27T19:09:31Z",
+    "number": 7947,
+    "state": "closed",
+    "title": "Add io.github.erascardsilva.agenteIA",
+    "url": "https://github.com/flathub/flathub/pull/7947"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-27T15:20:29Z",
+    "number": 7943,
+    "state": "closed",
+    "title": "Add io.github.sviluppoarte1-lang.SuperLinuxUtility",
+    "url": "https://github.com/flathub/flathub/pull/7943"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-26T21:06:54Z",
+    "number": 7938,
+    "state": "closed",
+    "title": "Add io.github.gaorfg_bit.Mural",
+    "url": "https://github.com/flathub/flathub/pull/7938"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-26T20:50:40Z",
+    "number": 7937,
+    "state": "closed",
+    "title": "Add io.github.kaptanoguz.OnlineMovieCatalog",
+    "url": "https://github.com/flathub/flathub/pull/7937"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-26T12:36:10Z",
+    "number": 7935,
+    "state": "closed",
+    "title": "Add za.co.mzansiinnovationhub.mih",
+    "url": "https://github.com/flathub/flathub/pull/7935"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-25T23:30:01Z",
+    "number": 7932,
+    "state": "closed",
+    "title": "Add com.storcke64.hts_time",
+    "url": "https://github.com/flathub/flathub/pull/7932"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-23T20:23:40Z",
+    "number": 7914,
+    "state": "closed",
+    "title": "Add io.github.MohammedEl_sayedAhmed.Clipman",
+    "url": "https://github.com/flathub/flathub/pull/7914"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-23T19:10:28Z",
+    "number": 7913,
+    "state": "closed",
+    "title": "Add com.martinwaweru.RocketLander",
+    "url": "https://github.com/flathub/flathub/pull/7913"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-22T23:34:56Z",
+    "number": 7909,
+    "state": "closed",
+    "title": "Add com.hiresti.player",
+    "url": "https://github.com/flathub/flathub/pull/7909"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-22T23:16:33Z",
+    "number": 7908,
+    "state": "closed",
+    "title": "Add com.hiresti.player",
+    "url": "https://github.com/flathub/flathub/pull/7908"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-22T18:24:03Z",
+    "number": 7904,
+    "state": "closed",
+    "title": "Add com.clipman.Clipman",
+    "url": "https://github.com/flathub/flathub/pull/7904"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-22T05:21:59Z",
+    "number": 7892,
+    "state": "closed",
+    "title": "Add com.openstickies.OpenStickies",
+    "url": "https://github.com/flathub/flathub/pull/7892"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-22T03:57:11Z",
+    "number": 7891,
+    "state": "closed",
+    "title": "Add ink.freesign.app",
+    "url": "https://github.com/flathub/flathub/pull/7891"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-21T20:49:57Z",
+    "number": 7888,
+    "state": "closed",
+    "title": "Add me.rueegger.bootmate",
+    "url": "https://github.com/flathub/flathub/pull/7888"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-21T14:05:17Z",
+    "number": 7885,
+    "state": "closed",
+    "title": "Add cat.radiotrama.radio_trama",
+    "url": "https://github.com/flathub/flathub/pull/7885"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-20T10:53:48Z",
+    "number": 7870,
+    "state": "closed",
+    "title": "Add br.com.irse.verse",
+    "url": "https://github.com/flathub/flathub/pull/7870"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-19T05:18:36Z",
+    "number": 7861,
+    "state": "closed",
+    "title": "Add dev.pinkpixel.PixelConvert",
+    "url": "https://github.com/flathub/flathub/pull/7861"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-19T04:56:38Z",
+    "number": 7860,
+    "state": "closed",
+    "title": "Add BillTracker",
+    "url": "https://github.com/flathub/flathub/pull/7860"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-17T19:15:43Z",
+    "number": 7851,
+    "state": "closed",
+    "title": "Add io.github.lluciocc.Vish",
+    "url": "https://github.com/flathub/flathub/pull/7851"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-17T18:18:29Z",
+    "number": 7849,
+    "state": "closed",
+    "title": "Add io.github.jalau_capstones.pacman-recreation",
+    "url": "https://github.com/flathub/flathub/pull/7849"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-17T04:13:59Z",
+    "number": 7844,
+    "state": "closed",
+    "title": "Add io.github.jalaucapstones.pacman-recreation",
+    "url": "https://github.com/flathub/flathub/pull/7844"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-14T19:57:53Z",
+    "number": 7835,
+    "state": "closed",
+    "title": "Add ie.fio.dfakeseeder",
+    "url": "https://github.com/flathub/flathub/pull/7835"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-14T19:22:10Z",
+    "number": 7834,
+    "state": "closed",
+    "title": "Add ie.fio.dfakeseeder",
+    "url": "https://github.com/flathub/flathub/pull/7834"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-14T15:37:09Z",
+    "number": 7833,
+    "state": "closed",
+    "title": "Initial submission of tv.cybertelly.CyberTelly",
+    "url": "https://github.com/flathub/flathub/pull/7833"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-13T17:14:40Z",
+    "number": 7826,
+    "state": "closed",
+    "title": "Add me.ahmetcetinkaya.whph",
+    "url": "https://github.com/flathub/flathub/pull/7826"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-13T02:11:32Z",
+    "number": 7816,
+    "state": "closed",
+    "title": "Add com.LandonAndEmma.DisgaeaDSManager",
+    "url": "https://github.com/flathub/flathub/pull/7816"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-12T22:40:51Z",
+    "number": 7813,
+    "state": "closed",
+    "title": "Add net.gargoris.chris.wxyams (wxYam's)",
+    "url": "https://github.com/flathub/flathub/pull/7813"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-12T17:59:41Z",
+    "number": 7810,
+    "state": "closed",
+    "title": "Add io.lamco.rdp-server",
+    "url": "https://github.com/flathub/flathub/pull/7810"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-11T07:21:00Z",
+    "number": 7795,
+    "state": "closed",
+    "title": "Add org.kde.ishi",
+    "url": "https://github.com/flathub/flathub/pull/7795"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-11T07:15:59Z",
+    "number": 7794,
+    "state": "closed",
+    "title": "Add org.kde.ishi",
+    "url": "https://github.com/flathub/flathub/pull/7794"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-08T22:54:04Z",
+    "number": 7777,
+    "state": "closed",
+    "title": "Add io.github.tobagin.Tilepaint",
+    "url": "https://github.com/flathub/flathub/pull/7777"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-08T21:11:50Z",
+    "number": 7776,
+    "state": "closed",
+    "title": "Add io.github.tobagin.kuro",
+    "url": "https://github.com/flathub/flathub/pull/7776"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-08T17:21:12Z",
+    "number": 7774,
+    "state": "closed",
+    "title": "Add ai.milady.Milaidy",
+    "url": "https://github.com/flathub/flathub/pull/7774"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-06T20:47:32Z",
+    "number": 7760,
+    "state": "closed",
+    "title": "Add com.github.ElysiumDisc.nautune",
+    "url": "https://github.com/flathub/flathub/pull/7760"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-05T21:26:58Z",
+    "number": 7756,
+    "state": "closed",
+    "title": "Add gg.cs2central.SteamAuthenticator",
+    "url": "https://github.com/flathub/flathub/pull/7756"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-05T20:17:35Z",
+    "number": 7755,
+    "state": "closed",
+    "title": "Add io.github.dagaza.FlipStack",
+    "url": "https://github.com/flathub/flathub/pull/7755"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-05T16:40:36Z",
+    "number": 7754,
+    "state": "closed",
+    "title": "Add FlipStack",
+    "url": "https://github.com/flathub/flathub/pull/7754"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-04T13:59:48Z",
+    "number": 7739,
+    "state": "closed",
+    "title": "Add io.github.NxTSolutions.Timeshit",
+    "url": "https://github.com/flathub/flathub/pull/7739"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-03T21:17:45Z",
+    "number": 7735,
+    "state": "closed",
+    "title": "Add io.github.gregfelice.DailyDriver",
+    "url": "https://github.com/flathub/flathub/pull/7735"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-02-02T14:06:25Z",
+    "number": 7726,
+    "state": "closed",
+    "title": "Add io.github.kprakesh1984.Symphonie",
+    "url": "https://github.com/flathub/flathub/pull/7726"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-30T13:04:58Z",
+    "number": 7701,
+    "state": "closed",
+    "title": "Add com.user.AuroraApplet",
+    "url": "https://github.com/flathub/flathub/pull/7701"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-29T13:56:18Z",
+    "number": 7698,
+    "state": "closed",
+    "title": "Add md.thomas.shard.launcher",
+    "url": "https://github.com/flathub/flathub/pull/7698"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-29T13:24:25Z",
+    "number": 7697,
+    "state": "closed",
+    "title": "Add md.thomas.shard.launcher",
+    "url": "https://github.com/flathub/flathub/pull/7697"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-27T17:57:57Z",
+    "number": 7685,
+    "state": "closed",
+    "title": "Add io.github.vadi2.postured",
+    "url": "https://github.com/flathub/flathub/pull/7685"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-24T03:33:43Z",
+    "number": 7665,
+    "state": "closed",
+    "title": "App Submission: com.betu.VersiculoDiario",
+    "url": "https://github.com/flathub/flathub/pull/7665"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-19T10:40:13Z",
+    "number": 7627,
+    "state": "closed",
+    "title": "Add io.lamco.rdp-server",
+    "url": "https://github.com/flathub/flathub/pull/7627"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-17T11:35:06Z",
+    "number": 7610,
+    "state": "closed",
+    "title": "Add Razer Control Center",
+    "url": "https://github.com/flathub/flathub/pull/7610"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-17T11:32:21Z",
+    "number": 7609,
+    "state": "closed",
+    "title": "Add Argus Overview",
+    "url": "https://github.com/flathub/flathub/pull/7609"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-17T09:51:55Z",
+    "number": 7608,
+    "state": "closed",
+    "title": "Add com.aeroftp.app",
+    "url": "https://github.com/flathub/flathub/pull/7608"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-17T07:37:22Z",
+    "number": 7604,
+    "state": "closed",
+    "title": "Add io.github.reality2_roycdavies.cosmic-bing-wallpaper",
+    "url": "https://github.com/flathub/flathub/pull/7604"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-17T07:36:45Z",
+    "number": 7603,
+    "state": "closed",
+    "title": "Add io.github.reality2_roycdavies.cosmic-runkat",
+    "url": "https://github.com/flathub/flathub/pull/7603"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-17T01:40:34Z",
+    "number": 7602,
+    "state": "closed",
+    "title": "Add io.github.reality2-roycdavies.cosmic-runkat",
+    "url": "https://github.com/flathub/flathub/pull/7602"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-16T19:50:45Z",
+    "number": 7600,
+    "state": "closed",
+    "title": "Add carmenta",
+    "url": "https://github.com/flathub/flathub/pull/7600"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-12T21:12:35Z",
+    "number": 7566,
+    "state": "closed",
+    "title": "Add com.github.shmlkv.VoiceInput",
+    "url": "https://github.com/flathub/flathub/pull/7566"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-12T20:48:59Z",
+    "number": 7564,
+    "state": "closed",
+    "title": "Add Razer Control Center",
+    "url": "https://github.com/flathub/flathub/pull/7564"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-09T16:19:05Z",
+    "number": 7540,
+    "state": "closed",
+    "title": "Add org.tac.writer",
+    "url": "https://github.com/flathub/flathub/pull/7540"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-09T12:37:11Z",
+    "number": 7538,
+    "state": "closed",
+    "title": "Add org.tac.writer",
+    "url": "https://github.com/flathub/flathub/pull/7538"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-08T21:58:04Z",
+    "number": 7536,
+    "state": "closed",
+    "title": "Add org.tac.writer",
+    "url": "https://github.com/flathub/flathub/pull/7536"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-08T21:44:20Z",
+    "number": 7535,
+    "state": "closed",
+    "title": "Add BrightEyes (org.jeremy.BrightEyes)",
+    "url": "https://github.com/flathub/flathub/pull/7535"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-08T10:46:16Z",
+    "number": 7530,
+    "state": "closed",
+    "title": "Add Com.yourorg.wcat",
+    "url": "https://github.com/flathub/flathub/pull/7530"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-07T23:19:22Z",
+    "number": 7524,
+    "state": "closed",
+    "title": "Create io.github.vdirienzo.TmuxGUI.yml",
+    "url": "https://github.com/flathub/flathub/pull/7524"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-07T22:23:40Z",
+    "number": 7522,
+    "state": "closed",
+    "title": "Add io.github.vdirienzo.TmuxGUI",
+    "url": "https://github.com/flathub/flathub/pull/7522"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-07T21:20:37Z",
+    "number": 7521,
+    "state": "closed",
+    "title": "Add io.github.vdirienzo.TmuxGUI",
+    "url": "https://github.com/flathub/flathub/pull/7521"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-06T18:00:47Z",
+    "number": 7506,
+    "state": "closed",
+    "title": "Add AeroFTP - Modern FTP client built with Tauri",
+    "url": "https://github.com/flathub/flathub/pull/7506"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-06T11:30:08Z",
+    "number": 7503,
+    "state": "closed",
+    "title": "Add io.github.speeko.QuickWebmRecorder",
+    "url": "https://github.com/flathub/flathub/pull/7503"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-05T15:12:33Z",
+    "number": 7495,
+    "state": "closed",
+    "title": "Add io.github.dyslechtchitect.tfcbm",
+    "url": "https://github.com/flathub/flathub/pull/7495"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-05T05:15:50Z",
+    "number": 7487,
+    "state": "closed",
+    "title": "added manifest",
+    "url": "https://github.com/flathub/flathub/pull/7487"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-04T18:27:25Z",
+    "number": 7483,
+    "state": "closed",
+    "title": "Add com.github.storo.Guanaco",
+    "url": "https://github.com/flathub/flathub/pull/7483"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-04T13:38:20Z",
+    "number": 7480,
+    "state": "closed",
+    "title": "New App Submission: uz.mohirlab.senbrua",
+    "url": "https://github.com/flathub/flathub/pull/7480"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-04T06:41:32Z",
+    "number": 7479,
+    "state": "closed",
+    "title": "Add uz.mohirlab.senbrua",
+    "url": "https://github.com/flathub/flathub/pull/7479"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-04T05:40:54Z",
+    "number": 7478,
+    "state": "closed",
+    "title": "Add net.reformedwitness.konfessio",
+    "url": "https://github.com/flathub/flathub/pull/7478"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T19:33:01Z",
+    "number": 7465,
+    "state": "closed",
+    "title": "App com.linuxlaghouatalgeria.clean linuxpc",
+    "url": "https://github.com/flathub/flathub/pull/7465"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T19:07:42Z",
+    "number": 7464,
+    "state": "closed",
+    "title": "Add com.linuxlaghouatalgeria.CleanLinuxpc",
+    "url": "https://github.com/flathub/flathub/pull/7464"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T17:58:45Z",
+    "number": 7463,
+    "state": "closed",
+    "title": "Add com.linuxlaghouatalgeria.CleanLinuxpc",
+    "url": "https://github.com/flathub/flathub/pull/7463"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T16:43:46Z",
+    "number": 7462,
+    "state": "closed",
+    "title": "Add com.openanime.app",
+    "url": "https://github.com/flathub/flathub/pull/7462"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T05:34:22Z",
+    "number": 7458,
+    "state": "closed",
+    "title": "Add com.linuxlaghouatalgeria.CleanLinuxpc",
+    "url": "https://github.com/flathub/flathub/pull/7458"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T05:17:41Z",
+    "number": 7457,
+    "state": "closed",
+    "title": "Add CleanLinuxpc application",
+    "url": "https://github.com/flathub/flathub/pull/7457"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-02T04:31:43Z",
+    "number": 7456,
+    "state": "closed",
+    "title": "Add CleanLinuxpc manifest",
+    "url": "https://github.com/flathub/flathub/pull/7456"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-01T12:58:20Z",
+    "number": 7451,
+    "state": "closed",
+    "title": "Analog Studio for VLSI Tools",
+    "url": "https://github.com/flathub/flathub/pull/7451"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-01T11:56:48Z",
+    "number": 7449,
+    "state": "closed",
+    "title": "Add AnalogStudio - Professional Analog Circuit Design Tool",
+    "url": "https://github.com/flathub/flathub/pull/7449"
+  },
+  {
+    "cohort": "ai_slop",
+    "created_at": "2026-01-01T11:52:47Z",
+    "number": 7448,
+    "state": "closed",
+    "title": "Add AnalogStudio - Professional Analog Circuit Design Tool",
+    "url": "https://github.com/flathub/flathub/pull/7448"
+  }
+]
